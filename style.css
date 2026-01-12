@@ -56,14 +56,6 @@
         cursor: pointer;
     }
 
-    ;
-
-    .delete :hover {
-        background-color: rgb(77, 3, 3)
-    }
-
-    ;
-
     .additem {
         list-style: none;
         border-bottom: 1px solid #656565cd;
@@ -79,8 +71,4 @@
         height: 15px;
         margin-right: 20px;
     }
-}
-.check{
-    opacity: 0.3;
-    text-decoration: ;
 }

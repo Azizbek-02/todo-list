@@ -4,13 +4,15 @@ const list = document.querySelector('ul');
 form.addEventListener('submit', addItem);
 function addItem(e) {
   e.preventDefault();
-  let li = document.createElement('li');
-  list.appendChild(li)
+
   
   let text = document.createElement('p');
   let value = input.value.trim();
   if (value === "") { return };
-  text.textContent = value
+  text.textContent = value;
+
+    let li = document.createElement('li');
+  list.appendChild(li)
 
   let check = document.createElement("input");
   check.type = "checkbox"
@@ -29,6 +31,7 @@ function addItem(e) {
   }
   let button = document.createElement('button');
   button.textContent = " remove";
+  button.className = "delete";
   button.addEventListener("click", off)
   function off() {
     li.remove()
